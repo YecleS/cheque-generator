@@ -102,6 +102,13 @@ dialog {
 
 .cheque-container {
   position: relative;
+
+  width: 20.5cm;
+  height: 7.6cm;
+  background: rgb(255, 255, 255);
+  position: relative;
+  color: black;
+  border: 1px solid #ffffff;
 }
 
 .cheque-container p {
@@ -114,24 +121,24 @@ dialog {
 
 .cheque-name.metrobank {
   top: 70px;
-  left: 105px;
+  left: 130px;
 }
 
 .cheque-name.bpi {
   top: 70px;
-  left: 105px;
+  left: 130px;
 }
 
 
 
 .cheque-amount-words.metrobank {
   top: 100px;
-  left: 80px;
+  left: 100px;
 }
 
 .cheque-amount-words.bpi {
   top: 100px;
-  left: 80px;
+  left: 100px;
 }
 
 
@@ -186,10 +193,10 @@ dialog {
 
 .cheque-amount-pesos.metrobank {
   top: 70px;
-  right: 160px;
+  left: 550px;
 }
 
 .cheque-amount-pesos.bpi {
   top: 73px;
-  right: 160px;
+  left: 550px;
 }

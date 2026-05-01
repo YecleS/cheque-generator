@@ -85,9 +85,8 @@ function App() {
       <dialog ref={dialogRef}>
         <div className='preview-wrapper'>
           <div className='cheque-container' ref={chequeRef}>
-            <div className='cheque-preview metrobank' >
-              <img src={formData.template === 'metrobank'? Metrobank: BPI} alt="Cheque" />
-            </div>
+            {/* <div className='cheque-preview' >
+            </div> */}
 
             <p className={`cheque-name ${formData.template === 'metrobank'? 'metrobank': 'bpi'}`}>{formData.name}</p>
             <p className={`cheque-amount-words ${formData.template === 'metrobank'? 'metrobank':'bpi'}`}>{formData.amountWords}</p>
