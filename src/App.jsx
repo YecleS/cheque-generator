@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import html2canvas from 'html2canvas';
+import jsPDF from "jspdf";
 
 
 import Metrobank from './assets/metrobank-cheque.png'
@@ -35,16 +36,36 @@ function App() {
 
   }
 
-  const downloadPNG = async () => {
-    const canvas = await html2canvas(chequeRef.current, {
+  const downloadPDF = async () => {
+    const element = chequeRef.current;
+
+    const canvas = await html2canvas(element, {
       scale: 1,
+      backgroundColor: "#ffffff",
       useCORS: true,
     });
 
-    const link = document.createElement('a');
-    link.download = 'cheque.png';
-    link.href = canvas.toDataURL('image/png');
-    link.click();
+    const imgData = canvas.toDataURL("image/png");
+
+    const pdf = new jsPDF({
+      orientation: "portrait",
+      unit: "mm",
+      format: "a4", // 👈 A4 paper
+    });
+
+    const pageWidth = 210;
+    const pageHeight = 297;
+
+    const chequeWidth = 210;
+    const chequeHeight = 76;
+
+    // TOP LEFT POSITION
+    const x = 0;
+    const y = -6;
+
+    pdf.addImage(imgData, "PNG", x, y, chequeWidth, chequeHeight);
+
+    pdf.save("cheque.pdf");
   };
 
 
@@ -99,7 +120,7 @@ function App() {
           </div>
           <div className='button-container'> 
             <button className='btn' onClick={() => dialogRef.current.close()}>Cancel</button>
-            <button className='btn' onClick={downloadPNG}>Download</button>
+            <button className='btn' onClick={downloadPDF}>Download</button>
           </div>
         </div>
       </dialog>
