@@ -145,21 +145,21 @@ dialog {
 
 .cheque-date.metrobank {
   top: 38px;
-  right: 165px;
+  right: 168px;
   font-size: 15px !important;
   letter-spacing: 8px;
 }
 
 .cheque-month.metrobank {
   top: 38px;
-  right: 120px;
+  right: 124px;
   font-size: 15px !important;
   letter-spacing: 8px;
 }
 
 .cheque-year.metrobank {
   top: 38px;
-  right: 32px;
+  right: 34px;
   font-size: 15px !important;
   letter-spacing: 10px;
 }
@@ -168,21 +168,21 @@ dialog {
 
 .cheque-date.bpi {
   top: 38px;
-  right: 165px;
+  right: 168px;
   font-size: 15px !important;
   letter-spacing: 8px;
 }
 
 .cheque-month.bpi {
   top: 38px;
-  right: 120px;
+  right: 124px;
   font-size: 15px !important;
   letter-spacing: 8px;
 }
 
 .cheque-year.bpi {
   top: 38px;
-  right: 32px;
+  right: 34px;
   font-size: 15px !important;
   letter-spacing: 10px;
 }
@@ -193,11 +193,11 @@ dialog {
 
 .cheque-amount-pesos.metrobank {
   top: 68px;
-  left: 573px;
+  left: 568px;
 }
 
 .cheque-amount-pesos.bpi {
   top: 68px;
-  left: 573px;
+  left: 568px;
 }
 

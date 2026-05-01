@@ -61,7 +61,7 @@ function App() {
 
     // TOP LEFT POSITION
     const x = 0;
-    const y = -6;
+    const y = -2;
 
     pdf.addImage(imgData, "PNG", x, y, chequeWidth, chequeHeight);
 
