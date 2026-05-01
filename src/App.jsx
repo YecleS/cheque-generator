@@ -72,6 +72,7 @@ function App() {
   return (
     <div className='app'>
       <form onSubmit={handleSubmit}>
+        <h1 style={{fontSize:'28px', textAlign:'center', marginBottom:'1rem'}}>PRINT CHEQUE GENERATOR</h1>
         <div>
           <input type="text" placeholder='Enter Name' name='name' className='input-field' value={formData.name} onChange={onChange} />
         </div>

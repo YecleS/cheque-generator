@@ -18,7 +18,7 @@
 
   height: 100vh;
 
-  background: rgb(15, 15, 15);
+  background: rgb(26, 25, 25);
 }
 
 .app form {
@@ -86,7 +86,7 @@ form input {
 
 
 dialog {
-  background: black;
+  background: rgb(22, 22, 22);
   border: 1px solid white;
   border-radius: 8px;
 }
